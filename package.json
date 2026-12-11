@@ -101,7 +101,7 @@
     "playwright": "^1.62.0",
     "prettier": "^3.4.0",
     "tsx": "^4.23.15",
-    "typescript-eslint": "^8.56.1"
+    "typescript-eslint": "^8.75.0"
   },
   "license": "UNLICENSED"
 }
